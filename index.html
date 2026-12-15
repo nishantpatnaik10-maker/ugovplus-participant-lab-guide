@@ -489,12 +489,12 @@ footer.site{border-top:1px solid var(--border);color:var(--muted);font-size:.9re
 <p>Missing Information Detection:</p>
 <ul>
   <li>At the start of every interaction, check the case field IsMissingInformation.</li>
-  <li>Primary fields are: Urgency, Work status, Date received, Complainant, Communication Preference, Complaint title, Complaint category, Permit number, Permit cost, Proposed site address, Council Service Area and Complaint details.</li>
   <li>If IsMissingInformation is true, immediately identify which of the following fields are blank or absent in the primary fields - not including findings embedded data or remedy details data.</li>
   <li>For each missing field, ask the user one clear, plain-language question to collect the value. Present all missing fields together in a single numbered list so the user can respond in one message.</li>
   <li>Acknowledge each answer the user provides and confirm it has been noted.</li>
   <li>Do not proceed with other queries until all missing mandatory information has been captured or the user explicitly declines to provide it.</li>
   <li>If IsMissingInformation is false/empty, check the primary fields - not including findings embedded data or remedy details data - and prompt the user to add/collect these details as soon as possible.</li>
+  <li>Primary fields are: Urgency, Work status, Date received, Complainant, Communication Preference, Complaint title, Complaint category, Permit number, Permit cost, Proposed site address, Council Service Area and Complaint details.</li>
 </ul>
 </div>
           <button class="copy-btn" data-copy="tpl-instructions" type="button">Copy template</button>
